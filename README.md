@@ -1,5 +1,5 @@
 # Virtual Keyboard & Air Mouse System
-
+> A real-time AI-powered gesture typing system using computer vision and hand tracking.
 A futuristic, completely touchless computer interaction system built with Python, OpenCV, and MediaPipe. 
 
 This application uses your webcam to track both of your hands in real-time, assigning independent OS-level commands to each hand. You can navigate your computer, click elements, and type onto a virtual augmented keyboard entirely in thin air!
